@@ -59,7 +59,18 @@ const resourceMenu: MenuCategory[] = [
     items: [
       { label: "Science 7", available: false },
       { label: "Science 8", available: false },
-      { label: "Science 9", available: false },
+      {
+        label: "Science 9",
+        href: "/resources/science-9/space-exploration/altitude-azimuth",
+        available: true,
+        units: [
+          {
+            label: "Space Exploration",
+            name: "Altitude and Azimuth Simulation",
+            href: "/resources/science-9/space-exploration/altitude-azimuth",
+          },
+        ],
+      },
       {
         label: "Science 10", href: "/resources/science-10", available: true,
         units: [

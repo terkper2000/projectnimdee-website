@@ -67,6 +67,13 @@ const resources: Resource[] = [
   },
   {
     subject: "science",
+    title: "Science 9 – Space Exploration",
+    description: "Explore how astronomers describe a star's position with the interactive Altitude and Azimuth simulation.",
+    available: true,
+    href: "/resources/science-9/space-exploration/altitude-azimuth",
+  },
+  {
+    subject: "science",
     title: "Science 10",
     description: "Chemistry, physics, biology, and Earth science — 4 units covering chemical reactions, energy flow, living systems, and global climate. Alberta curriculum aligned.",
     available: true,

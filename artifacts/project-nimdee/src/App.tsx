@@ -49,6 +49,7 @@ import Privacy from "@/pages/Privacy";
 import LearningSupport from "@/pages/services/LearningSupport";
 import WebsiteDesign from "@/pages/services/WebsiteDesign";
 import Consulting from "@/pages/services/Consulting";
+import Science9AltitudeAzimuth from "@/pages/Science9AltitudeAzimuth";
 
 const queryClient = new QueryClient();
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -76,6 +77,7 @@ function Router() {
       <Route path="/resources/science-10/unit-c" component={Science10UnitC} />
       <Route path="/resources/science-10/unit-d" component={Science10UnitD} />
       <Route path="/resources/science-10" component={Science10} />
+      <Route path="/resources/science-9/space-exploration/altitude-azimuth" component={Science9AltitudeAzimuth} />
       <Route path="/resources/biology-20/flashcards" component={Biology20Flashcards} />
       <Route path="/resources/biology-20/quiz" component={Biology20Quiz} />
       <Route path="/resources/biology-20/unit-a" component={Biology20UnitA} />
